@@ -1,16 +1,27 @@
-## Hi there 👋
+```cpp
+#include <vector>
+#include <string>
 
-<!--
-**hamzahchaudhry/hamzahchaudhry** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+struct Me {
+    std::string role = "Computer Engineering Student @ UBC";
+    std::string location = "Vancouver, BC";
+    std::string graduation = "May 2028";
 
-Here are some ideas to get you started:
+    std::vector<std::string> languages = {
+        "C++", "C", "Python", "SystemVerilog", "Bash",
+        "Assembly (RISC-V, x86, ARM)"
+    };
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+    std::vector<std::string> experience = {
+        "Software Engineer @ OBD Experts",
+        "Embedded/Software Lead @ UBC Supermileage"
+    };
+
+    std::vector<std::string> interests = {
+        "Embedded Firmware",
+        "Operating Systems",
+        "CPU Architecture & Emulation",
+        "FPGA Design & Verification"
+    };
+} me;
+```
