@@ -29,7 +29,7 @@ const struct Me me = {
     "Embedded Firmware",
     "Operating Systems",
     "CPU Architecture & Emulation",
-    "FPGA Design & Verification"
+    "Digital Design & Verification"
   }
 };
 ```
