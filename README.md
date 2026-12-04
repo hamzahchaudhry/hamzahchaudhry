@@ -4,7 +4,7 @@ struct Me {
   const char *location;
   const char *graduation;
   const char *languages[6];
-  const char *experience[2];
+  const char *experience[3];
   const char *interests[4];
 };
 
@@ -21,8 +21,9 @@ const struct Me me = {
     "Assembly (RISC-V, x86, ARM)"
   },
   .experience = {
-    "Software Engineer @ OBD Experts",
-    "Embedded/Software Lead @ UBC Supermileage"
+    "Incoming Embedded Software Engineer Intern @ Fingerprint",
+    "Embedded/Software Lead @ UBC Supermileage",
+    "Software Engineer Intern @ OBD Experts"
   },
   .interests = {
     "Embedded Firmware",
